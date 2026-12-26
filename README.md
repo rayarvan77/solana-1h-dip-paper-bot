@@ -1,8 +1,8 @@
 # Solana 1H Dip-Buying Paper Bot
 
 ![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c.svg)
-![submissions](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/submissions.svg)
-![score](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/score.svg)
+![Rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/rayarvan77/solana-1h-dip-paper-bot/rank.svg)
+![Reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-00ada55c/rayarvan77/solana-1h-dip-paper-bot/reward.svg)
 
 An entry for the [make.fun](https://make.fun) bounty
 [Solana 1H Bar Paper Sprint](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-00ada55c),
